@@ -8,6 +8,6 @@ extern int RemoveLine(char *name, int SideToRemove);
 extern int MoveObject(char *name, double dx, double dy);
 extern int CreateShape(char *name, int sides, int length);
 extern void RotateObject(char *name, double angle);
-extern BOOL CheckCollision(char *object, char *CollisionObject);
+extern int CheckCollision(char *object, char *CollisionObject);
 
 #endif
